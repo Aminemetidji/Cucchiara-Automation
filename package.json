@@ -1,0 +1,34 @@
+{
+  "name": "flutter-web-playwright-tests",
+  "version": "1.0.0",
+  "description": "Testing framework for Flutter Web apps using Playwright and Cucumber",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --publish-quiet",
+    "test:chrome": "cross-env BROWSER=chromium cucumber-js",
+    "test:firefox": "cross-env BROWSER=firefox cucumber-js",
+    "test:webkit": "cross-env BROWSER=webkit cucumber-js",
+    "test:debug": "node --inspect-brk ./node_modules/.bin/cucumber-js",
+    "test:report": "node generateReport.js"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "flutter",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cucumber/cucumber": "^9.5.1",
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.3.1",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
